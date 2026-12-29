@@ -1,0 +1,6 @@
+{
+  "name": "California Home Insights",
+  "description": "Estimate median California neighborhood house values using a live Random Forest machine learning model served via FastAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

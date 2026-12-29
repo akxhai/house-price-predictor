@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+.venv312/
+venv/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node dependencies and builds
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large trained model (will be distributed through GitHub Releases)
+backend/models/*.joblib
